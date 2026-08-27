@@ -1,0 +1,24 @@
+agentic_internet/tools/browser_use.py
+  s_86d24eaeebcb12::t_b03e303a9439e9 66,122,189
+  s_86d24eaeebcb12::t_8d63972c552e0c 13,63-65,67-69,119-121,123-125,130-133,183-188,190-192
+tests/test_browser_use.py
+  s_86d24eaeebcb12::t_8d63972c552e0c 3-4,25-27,39-43,54,69-93
+pyproject.toml
+  s_86d24eaeebcb12::t_8d63972c552e0c 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "c492b109eddd15271f9957c157abaf8538ff3bfe",
+  "prompts": {},
+  "sessions": {
+    "s_86d24eaeebcb12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a005bc-1d17-73c3-b1f5-38259988bc61",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "MagMueller <mamagnus00@gmail.com>"
+    }
+  }
+}
